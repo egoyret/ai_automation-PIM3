@@ -1,0 +1,23 @@
+# --- Credenciales de la instancia n8n ---
+.env
+.env.*
+!.env.example
+
+# --- Backups generados por la CLI (n8n-py backup --output ./backups) ---
+backups/
+backup/
+*.bak
+*.backup
+
+# --- Python / entorno virtual ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# --- Sistema y editores ---
+.DS_Store
+.idea/
+.vscode/
+*.log
